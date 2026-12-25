@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="chart-title chart-desc">
+  <title id="chart-title">CitedMetrics Day-0 Self-Citation Baseline (Dec 25, 2026): 23.3% Brand Mention Rate, 0.0% Commercial Shortlists</title>
+  <desc id="chart-desc">Pre-optimization Day-0 audit of citedmetrics.com across 20 prompts and 3 live AI engines (60 live queries): Brand Reputation 86.7%, Research Attribution 6.7%, Commercial Shortlists 0.0%, Technical/Dev 0.0%. Domain citations: Perplexity 45.0%, ChatGPT 20.0%, Google AI Overviews 0.0%.</desc>
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Canvas & Editorial Frame -->
+  <rect x="0" y="0" width="1200" height="630" fill="#FFFFFF" />
+  <rect x="0.5" y="0.5" width="1199" height="629" fill="none" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="0" y="0" width="1200" height="6" fill="#1D4ED8" />
+
+  <!-- Header -->
+  <text x="56" y="44" font-size="13" font-weight="700" letter-spacing="1.1" fill="#1D4ED8">CITEDMETRICS PUBLIC DOGFOODING LAB | DAY-0 BASELINE (DEC 25, 2026 | 60 LIVE QUERIES)</text>
+  <text x="56" y="82" font-size="27.5" font-weight="800" fill="#0F172A">Day-0 Starting Line: 0.0% on Commercial Shortlists &amp; Google AIO</text>
+  <text x="56" y="110" font-size="15.5" font-weight="400" fill="#334155">Unedited pre-change baseline across 20 prompts x 3 live engines before shipping entity, schema, and open-source upgrades.</text>
+  <line x1="56" y1="128" x2="1144" y2="128" stroke="#E2E8F0" stroke-width="1.5" />
+
+  <!-- Left Top: 4 Stratified Prompt Buckets -->
+  <text x="56" y="162" font-size="13" font-weight="800" letter-spacing="0.7" fill="#1D4ED8">BRAND MENTION RATE BY PROMPT BUCKET (15 QUERIES EACH)</text>
+  <text x="56" y="199" font-size="14.5" font-weight="700" fill="#0F172A">Brand Reputation</text>
+  <rect x="284" y="183" width="365" height="24" rx="5" fill="#F1F5F9" />
+  <rect x="284" y="183" width="316" height="24" rx="5" fill="#1D4ED8" />
+  <text x="661" y="200" font-size="14" font-weight="800" fill="#1D4ED8">86.7% (13/15)</text>
+  <text x="56" y="243" font-size="14.5" font-weight="700" fill="#0F172A">Research Attribution</text>
+  <rect x="284" y="227" width="365" height="24" rx="5" fill="#F1F5F9" />
+  <rect x="284" y="227" width="24" height="24" rx="5" fill="#0F766E" />
+  <text x="661" y="244" font-size="14" font-weight="800" fill="#0F766E">6.7% (1/15)</text>
+  <text x="56" y="287" font-size="14.5" font-weight="700" fill="#0F172A">Commercial Shortlists</text>
+  <rect x="284" y="271" width="365" height="24" rx="5" fill="#F1F5F9" />
+  <rect x="284" y="271" width="4" height="24" rx="5" fill="#DC2626" />
+  <text x="661" y="288" font-size="14" font-weight="800" fill="#B91C1C">0.0% (0/15)</text>
+  <text x="56" y="331" font-size="14.5" font-weight="700" fill="#0F172A">Technical / Dev Queries</text>
+  <rect x="284" y="315" width="365" height="24" rx="5" fill="#F1F5F9" />
+  <rect x="284" y="315" width="4" height="24" rx="5" fill="#DC2626" />
+  <text x="661" y="332" font-size="14" font-weight="800" fill="#B91C1C">0.0% (0/15)</text>
+
+  <line x1="56" y1="368" x2="776" y2="368" stroke="#E2E8F0" stroke-width="1" />
+
+  <!-- Left Bottom: 3-Engine Domain Citation Rates -->
+  <text x="56" y="398" font-size="13" font-weight="800" letter-spacing="0.7" fill="#1D4ED8">DOMAIN CITATION RATE BY LIVE AI ENGINE (20 QUERIES EACH)</text>
+  <text x="56" y="435" font-size="14.5" font-weight="700" fill="#0F172A">Perplexity Sonar</text>
+  <rect x="284" y="419" width="365" height="24" rx="5" fill="#F1F5F9" />
+  <rect x="284" y="419" width="164" height="24" rx="5" fill="#1D4ED8" />
+  <text x="661" y="436" font-size="14" font-weight="800" fill="#1D4ED8">45.0% (9/20)</text>
+  <text x="56" y="479" font-size="14.5" font-weight="700" fill="#0F172A">ChatGPT Live Search</text>
+  <rect x="284" y="463" width="365" height="24" rx="5" fill="#F1F5F9" />
+  <rect x="284" y="463" width="73" height="24" rx="5" fill="#0F766E" />
+  <text x="661" y="480" font-size="14" font-weight="800" fill="#0F766E">20.0% (4/20)</text>
+  <text x="56" y="523" font-size="14.5" font-weight="700" fill="#0F172A">Google AI Overviews</text>
+  <rect x="284" y="507" width="365" height="24" rx="5" fill="#F1F5F9" />
+  <rect x="284" y="507" width="4" height="24" rx="5" fill="#DC2626" />
+  <text x="661" y="524" font-size="14" font-weight="800" fill="#B91C1C">0.0% (0/20)</text>
+
+  <!-- Right Panel: Honest Day-0 Scorecard -->
+  <rect x="802" y="148" width="342" height="178" rx="12" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.5" />
+  <text x="826" y="178" font-size="12.5" font-weight="800" letter-spacing="0.9" fill="#B91C1C">DAY-0 NON-BRAND STARTING POINT</text>
+  <text x="826" y="246" font-size="58" font-weight="900" fill="#B91C1C">0.0%</text>
+  <text x="826" y="276" font-size="15.5" font-weight="700" fill="#0F172A">Commercial &amp; Technical Buckets</text>
+  <text x="826" y="302" font-size="13.5" font-weight="500" fill="#334155">0/30 mentions across Buckets 2 &amp; 4</text>
+
+  <rect x="802" y="342" width="342" height="214" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="826" y="370" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#1D4ED8">VERIFIED DAY-0 KPI LEDGER (60/60)</text>
+  <line x1="826" y1="382" x2="1120" y2="382" stroke="#E2E8F0" stroke-width="1" />
+  <text x="826" y="410" font-size="13.5" font-weight="600" fill="#334155">Overall Brand Mentions</text>
+  <text x="1120" y="410" text-anchor="end" font-size="14" font-weight="800" fill="#0F172A">23.3% (14/60)</text>
+  <text x="826" y="444" font-size="13.5" font-weight="600" fill="#334155">citedmetrics.com Citations</text>
+  <text x="1120" y="444" text-anchor="end" font-size="14" font-weight="800" fill="#1D4ED8">21.7% (13/60)</text>
+  <text x="826" y="478" font-size="13.5" font-weight="600" fill="#334155">3rd-Party Entity Citations</text>
+  <text x="1120" y="478" text-anchor="end" font-size="14" font-weight="800" fill="#B91C1C">5.0% (3/60)</text>
+  <text x="826" y="512" font-size="13.5" font-weight="600" fill="#334155">Brand Accuracy Score</text>
+  <text x="1120" y="512" text-anchor="end" font-size="14" font-weight="800" fill="#0F172A">54.7 / 100</text>
+  <text x="826" y="542" font-size="12.5" font-weight="600" fill="#B91C1C">Stale legacy-price cache: 33 hits in 6 replies</text>
+
+  <!-- Canonical Editorial Footer -->
+  <rect x="1" y="578" width="1198" height="51" fill="#F8FAFC" />
+  <line x1="1" y1="578" x2="1199" y2="578" stroke="#E2E8F0" stroke-width="1" />
+  <text x="56" y="609" font-size="13.5" font-weight="600" fill="#334155">Source: CitedMetrics Public Self-Citation Log (Day 0: Dec 25, 2026, CC-BY-4.0) | citedmetrics.com/dogfood/</text>
+  <rect x="1008" y="591" width="136" height="24" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1" />
+  <text x="1076" y="607.5" text-anchor="middle" font-size="12" font-weight="700" fill="#1D4ED8">CC-BY-4.0 OPEN</text>
+</svg>

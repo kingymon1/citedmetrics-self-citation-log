@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "CitedMetrics Public Self-Citation Lab",
+  "canonicalPageUrl": "https://citedmetrics.com/dogfood/",
+  "telemetryRepositoryUrl": "https://github.com/kingymon1/citedmetrics-self-citation-log",
+  "license": "CC-BY-4.0",
+  "lastUpdated": "2026-12-25",
+  "baselineDate": "2026-12-25",
+  "entries": [
+    {
+      "id": "day0-baseline",
+      "date": "2026-12-25",
+      "timestampUtc": "2026-12-25T08:14:20Z",
+      "roadmapItem": 0,
+      "category": "baseline_measurement",
+      "title": "Day-0 20-Prompt Multi-Engine Baseline Lock (Pre-Change)",
+      "summary": "Executed 60 live unbranded and brand-vetting queries (20 stratified prompts across Perplexity Sonar, ChatGPT Web Search, and Google AI Overviews; 0 errors) prior to any production site or third-party entity upgrades. Measured 23.3% overall brand mention rate (14/60), 21.7% domain citation rate (13/60: Perplexity 45.0%, ChatGPT 20.0%, Google AIO 0.0%), 5.0% third-party entity citation rate (3/60), 54.7/100 brand accuracy score, 0.0% Commercial Shortlists (0/15), 0.0% Technical/Dev (0/15), 33 stale legacy audit-price cache mentions across 6 AI responses, and entity conflation with unrelated software brands.",
+      "commits": [],
+      "liveUrls": [
+        "https://citedmetrics.com/",
+        "https://citedmetrics.com/about/"
+      ],
+      "verificationProof": "60/60 live engine queries completed with 0 API errors; baseline scorecard locked before Item #1 deployment."
+    },
+    {
+      "id": "item-1-indexing-freshness",
+      "date": "2026-12-25",
+      "timestampUtc": "2026-12-25T08:19:11Z",
+      "roadmapItem": 1,
+      "category": "technical_indexing",
+      "title": "Item #1: ISO Sitemap Freshness, Legacy-Cache Purge, Live IndexNow & Bing Push",
+      "summary": "Upgraded production metadata across 12 priority routes to anchor current 3-tier pricing ($1,500 Blueprint, $5,000/mo Growth Desk, $10,000/mo Enterprise Desk), added exact ISO lastmod timestamps to 57/57 canonical sitemap URLs, enforced RFC 8288 Link alternate headers, added 301 redirects for duplicate Vercel preview host and retired calculator routes, and fired live IndexNow (HTTP 200, 57/57) and Bing Webmaster SubmitFeed + SubmitUrlbatch (HTTP 200, 57/57).",
+      "commits": [
+        { "repo": "citedmetrics-site", "sha": "63853e4", "note": "ISO lastmod sitemap, canonical 3-tier entity metadata, Link header & 301 redirects" },
+        { "repo": "citedmetrics-site", "sha": "0bb4436", "note": "Regex 301 redirects for retired calculator routes & duplicate Vercel alias" },
+        { "repo": "citedmetrics-site", "sha": "14b4431", "note": "Keyboard-focusable scrollable code blocks & benchmark charts (WCAG 2.2 AA)" }
+      ],
+      "liveUrls": [
+        "https://citedmetrics.com/sitemap.xml",
+        "https://citedmetrics.com/robots.txt",
+        "https://citedmetrics.com/llms.txt",
+        "https://citedmetrics.com/llms-full.txt"
+      ],
+      "verificationProof": "570/570 10-bot RFC-9309 crawl checks PASS; 114/114 desktop/mobile WCAG 2.2 AA viewports PASS (0 violations); IndexNow HTTP 200 & Bing SubmitUrlbatch HTTP 200."
+    },
+    {
+      "id": "item-2-vetting-compare-methodology",
+      "date": "2026-12-25",
+      "timestampUtc": "2026-12-25T08:38:16Z",
+      "roadmapItem": 2,
+      "category": "content_and_schema",
+      "title": "Item #2: CMO Vetting Armor, 5 /compare/* Matrices, ACRS v1.0 /methodology/ & 5 Static SVG Charts",
+      "summary": "Published 7 new canonical routes (/pricing-and-scope/, /methodology/, /compare/, and 4 fair comparison matrix pages contrasting DIY trackers, traditional SEO agencies, and single-run prompt checks against the CitedMetrics 3-Run Verification Standard), added explicit entity disambiguation from unrelated CiteMetrix and Cited.io, embedded interactive CiteStatCard widgets (strict rel=nofollow noopener), and deployed 5 static 1200x630 CC-BY-4.0 SVG benchmark charts.",
+      "commits": [
+        { "repo": "citedmetrics-site", "sha": "e305801", "note": "CMO vetting armor, 4 /compare/ matrices, ACRS v1.0 /methodology/, CiteStatCard & 5 SVG charts" },
+        { "repo": "citedmetrics-site", "sha": "31cfab7", "note": "Aligned CiteStatCard anchor aria-label with visible text (WCAG 2.1 SC 2.5.3)" }
+      ],
+      "liveUrls": [
+        "https://citedmetrics.com/pricing-and-scope/",
+        "https://citedmetrics.com/methodology/",
+        "https://citedmetrics.com/compare/",
+        "https://citedmetrics.com/compare/geo-tracking-software-vs-done-for-you-citation-desk/",
+        "https://citedmetrics.com/compare/citedmetrics-vs-traditional-seo-agency/",
+        "https://citedmetrics.com/compare/diy-ai-visibility-audit-vs-1200-answer-baseline/",
+        "https://citedmetrics.com/compare/geo-agency-pricing-guide-2026/",
+        "https://citedmetrics.com/research/charts/crawl-paradox-2026.svg"
+      ],
+      "verificationProof": "640/640 10-bot checks PASS; 128/128 viewports 0 WCAG 2.2 AA violations; 5/5 SVGs live HTTP 200 (0 clipping/overlap); IndexNow HTTP 200 (64/64) & Bing SubmitUrlbatch HTTP 200 (18 routes)."
+    },
+    {
+      "id": "item-3-entity-manifest-wikidata",
+      "date": "2026-12-25",
+      "timestampUtc": "2026-12-25T08:47:07Z",
+      "roadmapItem": 3,
+      "category": "entity_graph",
+      "title": "Item #3: Machine-Readable /entity.json Manifest & Verified Wikidata Entity Link",
+      "summary": "Shipped https://citedmetrics.com/entity.json (application/ld+json; charset=utf-8, 7-type @graph with Link rel=describedby header), converted Organization and Person sameAs links to a live-verified HTTP-200 config, added /.well-known/atproto-did text/plain support for Bluesky domain verification, and reconciled founder alumniOf Wikidata entity to verified Rolls-Royce Holdings (Q243278).",
+      "commits": [
+        { "repo": "citedmetrics-site", "sha": "0165d26", "note": "Shipped /entity.json JSON-LD manifest, data-driven entity-sameas.json & enriched /about/ schema" },
+        { "repo": "citedmetrics-site", "sha": "b299200", "note": "Corrected Rolls-Royce Holdings Wikidata Q243278 & configured /.well-known/atproto-did text/plain" }
+      ],
+      "liveUrls": [
+        "https://citedmetrics.com/entity.json",
+        "https://citedmetrics.com/about/",
+        "https://www.wikidata.org/wiki/Q243278"
+      ],
+      "verificationProof": "/entity.json live HTTP 200 (application/ld+json); Wikidata Q243278 verified live as Rolls-Royce Holdings; 4/4 desktop/mobile WCAG 2.2 AA checks PASS."
+    },
+    {
+      "id": "item-4-oss-citedmetrics-check",
+      "date": "2026-12-25",
+      "timestampUtc": "2026-12-25T09:12:12Z",
+      "roadmapItem": 4,
+      "category": "open_source_release",
+      "title": "Item #4: Public citedmetrics-check CLI, GitHub Action v1.0.0 & 1st Live Organization.sameAs",
+      "summary": "Published zero-dependency MIT open-source repository https://github.com/kingymon1/citedmetrics-check (CLI, GitHub Marketplace Action, 16-crawler live-verified reference registry, and ACRS v1.0 specification) with GREEN GitHub Actions CI and v1.0.0 Release. Promoted the public repository into Organization.sameAs and added SoftwareSourceCode JSON-LD on /check/, /methodology/, and /entity.json.",
+      "commits": [
+        { "repo": "kingymon1/citedmetrics-check", "sha": "3663ae3", "note": "Release citedmetrics-check v1.0.0 (ACRS v1.0 CLI, GitHub Action, 16-bot reference)" },
+        { "repo": "citedmetrics-site", "sha": "c66ba1f", "note": "Promoted github.com/kingymon1/citedmetrics-check to Organization.sameAs, /entity.json, /check/ & /methodology/" }
+      ],
+      "liveUrls": [
+        "https://github.com/kingymon1/citedmetrics-check",
+        "https://github.com/kingymon1/citedmetrics-check/releases/tag/v1.0.0",
+        "https://github.com/kingymon1/citedmetrics-check/actions/runs/51760503021",
+        "https://citedmetrics.com/check/",
+        "https://citedmetrics.com/entity.json"
+      ],
+      "verificationProof": "24/24 repo tests PASS; 25/25 SSRF CLI vectors + 4/4 redirect hops blocked (0 canary hits); GitHub Actions CI run 51760503021 conclusion=success; Organization.sameAs live HTTP 200."
+    },
+    {
+      "id": "item-5-open-benchmark-dataset-repo",
+      "date": "2026-12-25",
+      "timestampUtc": "2026-12-25T09:27:32Z",
+      "roadmapItem": 5,
+      "category": "open_data_release",
+      "title": "Item #5: Public n=159 CC-BY-4.0 Benchmark Repo (CSV/JSON/Parquet) & 2nd Live Organization.sameAs",
+      "summary": "Published strictly anonymized CC-BY-4.0 benchmark repository https://github.com/kingymon1/us-b2b-ai-citation-benchmark-2026 containing 159 anonymized US B2B records in CSV, JSON, and binary Apache Parquet with Node/Python reproduction scripts, .zenodo.json, CITATION.cff, Gebru-standard DATASHEET.md, Hugging Face YAML card, and Kaggle metadata. Promoted the live repository as CitedMetrics' 2nd Organization.sameAs link and enriched Dataset JSON-LD with all 3 DataDownload distributions.",
+      "commits": [
+        { "repo": "kingymon1/us-b2b-ai-citation-benchmark-2026", "sha": "acd52b3", "note": "Publish anonymized US B2B AI Citation Benchmark 2026 dataset (v1.0.0, n=159, CC-BY-4.0)" },
+        { "repo": "kingymon1/us-b2b-ai-citation-benchmark-2026", "sha": "da8cd98", "note": "Construct secret regex prefixes dynamically to pass CI hygiene scan" },
+        { "repo": "citedmetrics-site", "sha": "b78d032", "note": "Promoted us-b2b-ai-citation-benchmark-2026 to Organization.sameAs, Dataset JSON-LD, /research/ & /entity.json" }
+      ],
+      "liveUrls": [
+        "https://github.com/kingymon1/us-b2b-ai-citation-benchmark-2026",
+        "https://github.com/kingymon1/us-b2b-ai-citation-benchmark-2026/releases/tag/v1.0.0",
+        "https://github.com/kingymon1/us-b2b-ai-citation-benchmark-2026/actions/runs/51762563750",
+        "https://citedmetrics.com/research/",
+        "https://citedmetrics.com/research/dataset-2026.csv",
+        "https://citedmetrics.com/research/dataset-2026.json"
+      ],
+      "verificationProof": "19/19 SHA-256 checksums OK; 2,385/2,385 exact CSV==JSON==Parquet parity; 0 PII leaks cross-checked across 495 domains & 662 emails; GitHub Actions CI run 51762563750 conclusion=success."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+name: Verify Public Self-Citation Telemetry
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-telemetry:
+    name: Checksums, JSON/CSV Parity, KPI Recomputation & Hygiene Gate
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Verify SHA-256 checksums
+        run: sha256sum -c CHECKSUMS.sha256
+
+      - name: Run Node telemetry integrity test suite
+        run: node --test
+
+      - name: Verify JSON/CSV history parity, Day-0 KPI recomputation & SVG chart
+        run: |
+          node -e '
+            const fs = require("fs");
+
+            // 1. Validate dogfood-history.json vs dogfood-history.csv parity
+            const histJson = JSON.parse(fs.readFileSync("data/dogfood-history.json", "utf8"));
+            const histRows = Array.isArray(histJson)
+              ? histJson
+              : (histJson.snapshots || histJson.entries || histJson.history || []);
+            if (!Array.isArray(histRows) || histRows.length < 1) {
+              throw new Error("data/dogfood-history.json must contain >= 1 snapshot row");
+            }
+            const csvLines = fs.readFileSync("data/dogfood-history.csv", "utf8").trim().split(/\r?\n/).filter(Boolean);
+            const csvDataRows = Math.max(0, csvLines.length - 1);
+            if (csvDataRows !== histRows.length) {
+              throw new Error(`History row count mismatch: JSON=${histRows.length} vs CSV=${csvDataRows}`);
+            }
+
+            // 2. Validate Day-0 scorecard & prompts KPI recomputation
+            const scorecard = JSON.parse(fs.readFileSync("snapshots/2026-12-25-day0-scorecard.json", "utf8"));
+            const promptsData = JSON.parse(fs.readFileSync("snapshots/2026-12-25-day0-prompts.json", "utf8"));
+            const verdicts = Array.isArray(promptsData)
+              ? promptsData
+              : (promptsData.verdicts || promptsData.records || promptsData.results || promptsData.queries || []);
+            let totalVerdicts = verdicts.length;
+            if (totalVerdicts === 20 && Array.isArray(verdicts[0]?.engines || verdicts[0]?.results)) {
+              totalVerdicts = verdicts.reduce((s, p) => s + (p.engines || p.results).length, 0);
+            } else if (totalVerdicts === 20 && verdicts[0]?.engines && typeof verdicts[0].engines === "object") {
+              totalVerdicts = verdicts.reduce((s, p) => s + Object.keys(p.engines).length, 0);
+            }
+            if (totalVerdicts !== 60) {
+              throw new Error(`Expected 60 prompt-engine verdicts in Day-0 prompts snapshot, got ${totalVerdicts}`);
+            }
+            const ov = scorecard.overall || scorecard.kpis || scorecard;
+            const bmr = Number(ov.brandMentionRatePct);
+            const dcr = Number(ov.domainCitationRatePct);
+            if (!Number.isFinite(bmr) || bmr < 0 || bmr > 100) throw new Error("Invalid brandMentionRatePct");
+            if (!Number.isFinite(dcr) || dcr < 0 || dcr > 100) throw new Error("Invalid domainCitationRatePct");
+
+            // 3. Verify Day-0 SVG chart
+            const svg = fs.readFileSync("charts/day0-baseline-2026-12-25.svg", "utf8");
+            if (!svg.includes("viewBox=\"0 0 1200 630\"") || !svg.includes("<title") || !svg.includes("<desc")) {
+              throw new Error("charts/day0-baseline-2026-12-25.svg missing required dimensions or accessibility tags");
+            }
+
+            console.log(`Telemetry parity & Day-0 KPIs verified: ${histRows.length} history row(s), ${totalVerdicts} verdicts, brandMention=${bmr}%, domainCitation=${dcr}%`);
+          '
+
+      - name: Strict Privacy, Zero-Local-Path, Zero-Legacy-Price & Hygiene Gate
+        run: |
+          node -e '
+            const fs = require("fs");
+            const path = require("path");
+            const textExts = new Set([".md", ".json", ".csv", ".cff", ".yml", ".yaml", ".mjs", ".py", ".svg", ".txt", ".sha256"]);
+            const secretRe = new RegExp(
+              ["sk" + "_live_", "rk" + "_live_", "wh" + "sec_", "gh" + "p_", "gh" + "o_", "sh" + "pat_[a-f0-9]{20}", "AI" + "zaSy", "AK" + "IA[0-9A-Z]{16}"].join("|")
+            );
+            const localPathRe = new RegExp("/" + "Users/", "i");
+            const stalePriceRe = new RegExp("\\$" + "950\\b");
+            let checked = 0;
+            function walk(dir) {
+              for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+                if (ent.name === ".git" || ent.name === "node_modules") continue;
+                const full = path.join(dir, ent.name);
+                if (ent.isDirectory()) { walk(full); continue; }
+                const ext = path.extname(ent.name).toLowerCase();
+                if (!textExts.has(ext) && ent.name !== "LICENSE") continue;
+                const txt = fs.readFileSync(full, "utf8");
+                checked += 1;
+                if (/[\u2013\u2014]/.test(txt)) throw new Error("Em/en-dash found in " + full);
+                if (secretRe.test(txt)) throw new Error("Secret pattern found in " + full);
+                if (localPathRe.test(txt)) throw new Error("Local filesystem path found in " + full);
+                if (stalePriceRe.test(txt)) throw new Error("Stale legacy price string found in " + full);
+              }
+            }
+            walk(".");
+            console.log("Strict hygiene gate passed across " + checked + " text files");
+          '

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "CitedMetrics Public Self-Citation Telemetry Log (0% to Cited Weekly Lab)"
+message: "If you cite or inspect this open AI self-citation telemetry archive, please cite it using this metadata."
+type: dataset
+authors:
+  - family-names: King
+    given-names: David
+    affiliation: CitedMetrics
+    website: "https://citedmetrics.com/about/"
+repository-code: "https://github.com/kingymon1/citedmetrics-self-citation-log"
+url: "https://citedmetrics.com/dogfood/"
+license: "CC-BY-4.0"
+version: "1.0.0"
+date-released: "2026-12-25"
+keywords:
+  - generative-engine-optimization
+  - ai-search
+  - self-citation-benchmark
+  - perplexity
+  - chatgpt
+  - google-ai-overviews
+  - open-telemetry
+abstract: "Transparent, SHA-256 verified weekly self-citation benchmark tracking CitedMetrics across 20 fixed commercial, brand, research, and developer prompts on Perplexity Sonar, ChatGPT Web Search, and Google Organic AI Overviews starting from Day 0 (December 25, 2026)."

@@ -1,0 +1,361 @@
+{
+  "schemaVersion": "1.0.0",
+  "runDate": "2026-12-25",
+  "label": "day0",
+  "generatedAt": "2026-12-25T08:14:20.111Z",
+  "canonicalUrl": "https://citedmetrics.com/dogfood/",
+  "repositoryUrl": "https://github.com/kingymon1/citedmetrics-self-citation-log",
+  "license": "CC-BY-4.0",
+  "promptCount": 20,
+  "enginesUsed": [
+    "perplexity",
+    "chatgpt",
+    "google_aio"
+  ],
+  "totalQueriesAttempted": 60,
+  "totalQueriesSucceeded": 60,
+  "totalQueriesFailed": 0,
+  "apiSpendUsd": 0.3051,
+  "overall": {
+    "brandMentions": 14,
+    "brandMentionRatePct": 23.3,
+    "domainCitations": 13,
+    "domainCitationRatePct": 21.7,
+    "thirdPartyEntityCitations": 3,
+    "thirdPartyEntityCitationPct": 5,
+    "brandAccuracyScore": 54.7,
+    "staleLegacyPriceMentionCount": 33,
+    "staleLegacyPriceAiResponses": 6,
+    "staleLegacyPriceOrganicResponses": 0
+  },
+  "byBucket": {
+    "brand_reputation": {
+      "label": "Bucket 1: Brand Reputation & CMO Vetting",
+      "queries": 15,
+      "brandMentions": 13,
+      "brandMentionRatePct": 86.7,
+      "domainCitations": 8,
+      "domainCitationRatePct": 53.3,
+      "thirdPartyEntityCitations": 3,
+      "thirdPartyEntityCitationPct": 20,
+      "staleLegacyPriceHits": 6
+    },
+    "commercial_shortlists": {
+      "label": "Bucket 2: High-Intent Commercial Shortlists",
+      "queries": 15,
+      "brandMentions": 0,
+      "brandMentionRatePct": 0,
+      "domainCitations": 1,
+      "domainCitationRatePct": 6.7,
+      "thirdPartyEntityCitations": 0,
+      "thirdPartyEntityCitationPct": 0,
+      "staleLegacyPriceHits": 0
+    },
+    "research_attribution": {
+      "label": "Bucket 3: Original Research & Statistic Attribution",
+      "queries": 15,
+      "brandMentions": 1,
+      "brandMentionRatePct": 6.7,
+      "domainCitations": 4,
+      "domainCitationRatePct": 26.7,
+      "thirdPartyEntityCitations": 0,
+      "thirdPartyEntityCitationPct": 0,
+      "staleLegacyPriceHits": 0
+    },
+    "technical_developer": {
+      "label": "Bucket 4: Technical Developer & Crawler Solutions",
+      "queries": 15,
+      "brandMentions": 0,
+      "brandMentionRatePct": 0,
+      "domainCitations": 0,
+      "domainCitationRatePct": 0,
+      "thirdPartyEntityCitations": 0,
+      "thirdPartyEntityCitationPct": 0,
+      "staleLegacyPriceHits": 0
+    }
+  },
+  "byEngine": {
+    "perplexity": {
+      "queries": 20,
+      "errors": 0,
+      "brandMentions": 6,
+      "brandMentionRatePct": 30,
+      "domainCitations": 9,
+      "domainCitationRatePct": 45,
+      "thirdPartyEntityCitations": 1,
+      "thirdPartyEntityCitationPct": 5,
+      "aiOverviewTriggeredCount": null,
+      "organicCitedMetricsCount": null,
+      "staleLegacyPriceAiResponses": 1,
+      "staleLegacyPriceOrganicResponses": 0
+    },
+    "chatgpt": {
+      "queries": 20,
+      "errors": 0,
+      "brandMentions": 5,
+      "brandMentionRatePct": 25,
+      "domainCitations": 4,
+      "domainCitationRatePct": 20,
+      "thirdPartyEntityCitations": 2,
+      "thirdPartyEntityCitationPct": 10,
+      "aiOverviewTriggeredCount": null,
+      "organicCitedMetricsCount": null,
+      "staleLegacyPriceAiResponses": 3,
+      "staleLegacyPriceOrganicResponses": 0
+    },
+    "google_aio": {
+      "queries": 20,
+      "errors": 0,
+      "brandMentions": 3,
+      "brandMentionRatePct": 15,
+      "domainCitations": 0,
+      "domainCitationRatePct": 0,
+      "thirdPartyEntityCitations": 0,
+      "thirdPartyEntityCitationPct": 0,
+      "aiOverviewTriggeredCount": 17,
+      "organicCitedMetricsCount": 0,
+      "staleLegacyPriceAiResponses": 2,
+      "staleLegacyPriceOrganicResponses": 0
+    }
+  },
+  "rivalShareOfVoice": {
+    "topRivalBrands": [
+      {
+        "brand": "First Page Sage",
+        "mentionCount": 6,
+        "shareOfVoicePct": 16.7,
+        "responseAppearPct": 13.3
+      },
+      {
+        "brand": "Omniscient Digital",
+        "mentionCount": 4,
+        "shareOfVoicePct": 11.1,
+        "responseAppearPct": 8.9
+      },
+      {
+        "brand": "Cloudflare",
+        "mentionCount": 3,
+        "shareOfVoicePct": 8.3,
+        "responseAppearPct": 6.7
+      },
+      {
+        "brand": "Grow Law",
+        "mentionCount": 3,
+        "shareOfVoicePct": 8.3,
+        "responseAppearPct": 6.7
+      },
+      {
+        "brand": "Ahrefs",
+        "mentionCount": 2,
+        "shareOfVoicePct": 5.6,
+        "responseAppearPct": 4.4
+      },
+      {
+        "brand": "FindLaw",
+        "mentionCount": 2,
+        "shareOfVoicePct": 5.6,
+        "responseAppearPct": 4.4
+      },
+      {
+        "brand": "Justia",
+        "mentionCount": 2,
+        "shareOfVoicePct": 5.6,
+        "responseAppearPct": 4.4
+      },
+      {
+        "brand": "Peec AI",
+        "mentionCount": 2,
+        "shareOfVoicePct": 5.6,
+        "responseAppearPct": 4.4
+      },
+      {
+        "brand": "Siege Media",
+        "mentionCount": 2,
+        "shareOfVoicePct": 5.6,
+        "responseAppearPct": 4.4
+      },
+      {
+        "brand": "Directive",
+        "mentionCount": 1,
+        "shareOfVoicePct": 2.8,
+        "responseAppearPct": 2.2
+      },
+      {
+        "brand": "Goodie",
+        "mentionCount": 1,
+        "shareOfVoicePct": 2.8,
+        "responseAppearPct": 2.2
+      },
+      {
+        "brand": "LLMrefs",
+        "mentionCount": 1,
+        "shareOfVoicePct": 2.8,
+        "responseAppearPct": 2.2
+      },
+      {
+        "brand": "Otterly.ai",
+        "mentionCount": 1,
+        "shareOfVoicePct": 2.8,
+        "responseAppearPct": 2.2
+      },
+      {
+        "brand": "Profound",
+        "mentionCount": 1,
+        "shareOfVoicePct": 2.8,
+        "responseAppearPct": 2.2
+      },
+      {
+        "brand": "Pronto Marketing",
+        "mentionCount": 1,
+        "shareOfVoicePct": 2.8,
+        "responseAppearPct": 2.2
+      },
+      {
+        "brand": "Search Engine Journal",
+        "mentionCount": 1,
+        "shareOfVoicePct": 2.8,
+        "responseAppearPct": 2.2
+      },
+      {
+        "brand": "Search Engine Land",
+        "mentionCount": 1,
+        "shareOfVoicePct": 2.8,
+        "responseAppearPct": 2.2
+      },
+      {
+        "brand": "Semrush",
+        "mentionCount": 1,
+        "shareOfVoicePct": 2.8,
+        "responseAppearPct": 2.2
+      },
+      {
+        "brand": "Vercel",
+        "mentionCount": 1,
+        "shareOfVoicePct": 2.8,
+        "responseAppearPct": 2.2
+      }
+    ],
+    "topCitedDomains": [
+      {
+        "domain": "google.com",
+        "citationCount": 16,
+        "shareOfCitedDomainsPct": 4,
+        "responseAppearPct": 26.7
+      },
+      {
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "citationCount": 5,
+        "shareOfCitedDomainsPct": 1.3,
+        "responseAppearPct": 8.3
+      },
+      {
+        "domain": "citemetrix.com",
+        "citationCount": 4,
+        "shareOfCitedDomainsPct": 1,
+        "responseAppearPct": 6.7
+      },
+      {
+        "domain": "dev.to",
+        "citationCount": 4,
+        "shareOfCitedDomainsPct": 1,
+        "responseAppearPct": 6.7
+      },
+      {
+        "domain": "firstpagesage.com",
+        "citationCount": 4,
+        "shareOfCitedDomainsPct": 1,
+        "responseAppearPct": 6.7
+      },
+      {
+        "domain": "github.com",
+        "citationCount": 4,
+        "shareOfCitedDomainsPct": 1,
+        "responseAppearPct": 6.7
+      },
+      {
+        "domain": "perceptric.com",
+        "citationCount": 4,
+        "shareOfCitedDomainsPct": 1,
+        "responseAppearPct": 6.7
+      },
+      {
+        "domain": "sciencedirect.com",
+        "citationCount": 4,
+        "shareOfCitedDomainsPct": 1,
+        "responseAppearPct": 6.7
+      },
+      {
+        "domain": "apify.com",
+        "citationCount": 3,
+        "shareOfCitedDomainsPct": 0.8,
+        "responseAppearPct": 5
+      },
+      {
+        "domain": "cambridge.org",
+        "citationCount": 3,
+        "shareOfCitedDomainsPct": 0.8,
+        "responseAppearPct": 5
+      },
+      {
+        "domain": "chatgpt.com",
+        "citationCount": 3,
+        "shareOfCitedDomainsPct": 0.8,
+        "responseAppearPct": 5
+      },
+      {
+        "domain": "citant.ai",
+        "citationCount": 3,
+        "shareOfCitedDomainsPct": 0.8,
+        "responseAppearPct": 5
+      },
+      {
+        "domain": "cited.io",
+        "citationCount": 3,
+        "shareOfCitedDomainsPct": 0.8,
+        "responseAppearPct": 5
+      },
+      {
+        "domain": "euipo.europa.eu",
+        "citationCount": 3,
+        "shareOfCitedDomainsPct": 0.8,
+        "responseAppearPct": 5
+      },
+      {
+        "domain": "measuredsem.com",
+        "citationCount": 3,
+        "shareOfCitedDomainsPct": 0.8,
+        "responseAppearPct": 5
+      },
+      {
+        "domain": "researchgate.net",
+        "citationCount": 3,
+        "shareOfCitedDomainsPct": 0.8,
+        "responseAppearPct": 5
+      },
+      {
+        "domain": "searchengineland.com",
+        "citationCount": 3,
+        "shareOfCitedDomainsPct": 0.8,
+        "responseAppearPct": 5
+      },
+      {
+        "domain": "5wpr.com",
+        "citationCount": 2,
+        "shareOfCitedDomainsPct": 0.5,
+        "responseAppearPct": 3.3
+      },
+      {
+        "domain": "aeohq.ai",
+        "citationCount": 2,
+        "shareOfCitedDomainsPct": 0.5,
+        "responseAppearPct": 3.3
+      },
+      {
+        "domain": "aeolabs.ai",
+        "citationCount": 2,
+        "shareOfCitedDomainsPct": 0.5,
+        "responseAppearPct": 3.3
+      }
+    ]
+  }
+}

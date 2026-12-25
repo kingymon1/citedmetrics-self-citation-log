@@ -1,0 +1,2 @@
+run_date,label,queries_succeeded,brand_mentions,brand_mention_rate_pct,domain_citations,domain_citation_rate_pct,third_party_entity_citations,third_party_entity_citation_pct,brand_accuracy_score,stale_legacy_price_mentions,bucket_brand_mention_pct,bucket_commercial_mention_pct,bucket_research_mention_pct,bucket_technical_mention_pct,engine_perplexity_citation_pct,engine_chatgpt_citation_pct,engine_google_aio_citation_pct,api_spend_usd
+2026-12-25,day0,60,14,23.3,13,21.7,3,5,54.7,33,86.7,0,6.7,0,45,20,0,0.3051

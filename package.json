@@ -1,0 +1,20 @@
+{
+  "name": "citedmetrics-self-citation-log",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Public, SHA-256 verified weekly AI self-citation telemetry archive for CitedMetrics across 20 fixed prompts on Perplexity, ChatGPT Web Search, and Google AI Overviews.",
+  "license": "CC-BY-4.0",
+  "homepage": "https://citedmetrics.com/dogfood/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kingymon1/citedmetrics-self-citation-log.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "verify": "node analysis/verify_telemetry.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

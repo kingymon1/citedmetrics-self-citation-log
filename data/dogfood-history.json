@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-25",
+  "canonicalUrl": "https://citedmetrics.com/dogfood/",
+  "repositoryUrl": "https://github.com/kingymon1/citedmetrics-self-citation-log",
+  "license": "CC-BY-4.0",
+  "entryCount": 1,
+  "entries": [
+    {
+      "runDate": "2026-12-25",
+      "label": "day0",
+      "generatedAt": "2026-12-25T08:14:20.111Z",
+      "snapshotFile": "snapshots/2026-12-25-day0-scorecard.json",
+      "promptsFile": "snapshots/2026-12-25-day0-prompts.json",
+      "queriesSucceeded": 60,
+      "brandMentions": 14,
+      "brandMentionRatePct": 23.3,
+      "domainCitations": 13,
+      "domainCitationRatePct": 21.7,
+      "thirdPartyEntityCitations": 3,
+      "thirdPartyEntityCitationPct": 5,
+      "brandAccuracyScore": 54.7,
+      "staleLegacyPriceMentions": 33,
+      "bucketBrandMentionPct": 86.7,
+      "bucketCommercialMentionPct": 0,
+      "bucketResearchMentionPct": 6.7,
+      "bucketTechnicalMentionPct": 0,
+      "enginePerplexityCitationPct": 45,
+      "engineChatgptCitationPct": 20,
+      "engineGoogleAioCitationPct": 0,
+      "apiSpendUsd": 0.3051,
+      "deltaFromPrevious": null
+    }
+  ]
+}
