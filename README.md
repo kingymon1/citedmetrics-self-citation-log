@@ -1,5 +1,7 @@
 # CitedMetrics Public Self-Citation Log (0% to Cited Weekly Lab)
 
+[![AI Crawler Ready](https://citedmetrics.com/api/badge.svg?domain=citedmetrics.com)](https://citedmetrics.com/check/?domain=citedmetrics.com)
+
 A dated, version-controlled log of how often live AI answer engines mention and cite CitedMetrics, starting from an unflattering Day-0 baseline.
 
 | Field | Value |
