@@ -1,12 +1,14 @@
 # CitedMetrics Public Self-Citation Log (0% to Cited Weekly Lab)
 
 [![AI Crawler Ready](https://citedmetrics.com/api/badge.svg?domain=citedmetrics.com)](https://citedmetrics.com/check/?domain=citedmetrics.com)
+[![Bing AI Citations (90d): 477,768 (52 owned sites)](https://citedmetrics.com/api/citations-badge.svg)](https://citedmetrics.com/proof-report/)
 
 A dated, version-controlled log of how often live AI answer engines mention and cite CitedMetrics, starting from an unflattering Day-0 baseline.
 
 | Field | Value |
 | --- | --- |
 | Canonical Live Dashboard | https://citedmetrics.com/dogfood/ |
+| Verified First-Party Proof Report | https://citedmetrics.com/proof-report/ |
 | Methodology | https://citedmetrics.com/methodology/ |
 | Baseline Date | 2026-12-25 (Day 0) |
 | Version | v1.0.0 |
@@ -69,6 +71,10 @@ An AI Overview triggered on 17/20 Google queries. The rates above use all 20 que
 ![CitedMetrics Day-0 Self-Citation Baseline Chart (2026-12-25)](charts/day0-baseline-2026-12-25.svg)
 
 Site and open-source changes shipped after this snapshot, also on 2026-12-25, are listed in `changelog.json`. None of them are reflected in the Day-0 figures.
+
+### Context vs. Bing Webmaster Tools AI Performance (2026-12-26)
+
+This repository tracks `60` fixed cross-engine prompts (Perplexity Sonar, ChatGPT Web Search, Google AI Overviews), where `citedmetrics.com` started at `0.0%` on Day-0 non-brand commercial shortlists. Separately, Bing Webmaster Tools AI Performance (`Microsoft Copilots and Partners`, audited `2026-12-26`) records `2,821` 90-day (`3,647` 6-month) citations for `citedmetrics.com` itself (rank `#18` across `74` founder-owned sites, including a `41.95%` citation rate on `"ai search audit pricing"`), within a wider first-party owned-site portfolio total of `477,768` 90-day (`580,982` 6-month) citations across `52/74` (`70.3%`) owned properties. These are founder-owned sites, not client case studies, and AI citations measure answer-share rather than direct referral clicks (the flagship owned site logged roughly `160` direct AI referral visits all year alongside `45,078` human visits). Full SHA-256-verified snapshot and evidence pack: https://citedmetrics.com/proof-report/.
 
 ## The 20-Prompt Stratified Weekly Protocol
 
